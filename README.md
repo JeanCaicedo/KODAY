@@ -1,6 +1,8 @@
 # KODAY
 
-Landing page de portafolio que simula el sitio de una agencia creativa ficticia. Construida como práctica de animaciones web con GSAP sobre Next.js y TypeScript.
+> Repositorio archivado. Lo conservo como referencia de lo que practiqué; ya no lo mantengo.
+
+Esqueleto del sitio de una agencia creativa ficticia, hecho para practicar una animación con GSAP sobre Next.js y TypeScript. Cada una de las cuatro páginas tiene el menú, el logo y un título animado; no llegué a escribir su contenido.
 
 ![Next.js](https://img.shields.io/badge/Next.js-12.1-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-17.0.2-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -13,9 +15,9 @@ Landing page de portafolio que simula el sitio de una agencia creativa ficticia.
 
 KODAY es una **agencia creativa ficticia**. El proyecto no corresponde a ningún cliente real: se trata de un ejercicio de portafolio personal centrado en la práctica de animaciones web, maquetación de secciones tipo landing y composición visual sobre un stack moderno de React.
 
-El objetivo principal al construirla fue experimentar con **GSAP** (GreenSock Animation Platform) para animar títulos y transiciones entre páginas, apoyándose en las convenciones de enrutamiento de **Next.js** con su directorio `pages/`. Cada vista replica la estructura típica de un sitio de agencia (inicio con claim, sección de proyectos, presentación del equipo y formulario de contacto) para servir como lienzo de práctica.
+El objetivo principal al construirla fue experimentar con **GSAP** (GreenSock Animation Platform) para animar la entrada de los títulos, apoyándose en las convenciones de enrutamiento de **Next.js** con su directorio `pages/`.
 
-El proyecto usa **Next.js 12 y React 17**, es decir, versiones anteriores a las actuales. Se mantiene tal cual como pieza de portafolio y no hay planes inmediatos de migrar a Next 14/15 o al App Router.
+El proyecto usa **Next.js 12 y React 17**, es decir, versiones anteriores a las actuales. Esas versiones tienen avisos de seguridad, así que no conviene publicarlo.
 
 ## Stack
 
@@ -24,7 +26,6 @@ El proyecto usa **Next.js 12 y React 17**, es decir, versiones anteriores a las 
 - **Lenguaje:** TypeScript 4.6
 - **Animaciones:** GSAP 3.12
 - **Estilos:** CSS Modules (`Home.module.css`) y estilos globales (`globals.css`)
-- **Métricas:** `web-vitals`
 - **Contenedores:** Docker y Docker Compose
 - **Linting:** ESLint 8 con `eslint-config-next`
 
@@ -33,9 +34,9 @@ El proyecto usa **Next.js 12 y React 17**, es decir, versiones anteriores a las 
 El enrutamiento usa el `pages/` de Next.js. Las rutas disponibles son:
 
 - `/` — Portada con el claim "THIS IS KODAY" y animación de entrada con GSAP.
-- `/proyectos` — Sección de proyectos de la agencia ficticia.
-- `/nosotros` — Presentación del equipo / quiénes son.
-- `/contactanos` — Vista de contacto.
+- `/proyectos` — Solo el título.
+- `/nosotros` — Solo el título.
+- `/contactanos` — Solo el título, sin formulario.
 
 Todas las páginas comparten la misma estructura base (nav con logo, menú principal y título animado) y usan el mismo módulo CSS.
 
@@ -105,7 +106,7 @@ KODAY/
 
 ## Estado del proyecto
 
-Proyecto de aprendizaje terminado en su versión actual. Funciona como escaparate estático de animaciones con GSAP y no se espera añadir nuevas páginas ni funcionalidades dinámicas. Las dependencias (Next 12, React 17, TypeScript 4.6) están varias versiones mayores por detrás de las actuales; **no está planificado actualizarlas en el corto plazo**.
+Ejercicio sin terminar y archivado. Las dependencias (Next 12, React 17, TypeScript 4.6) están varias versiones mayores por detrás de las actuales.
 
 ## Autor
 

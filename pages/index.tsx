@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import Head from 'next/head'
+import Link from 'next/link'
 import Image from 'next/image'
 import gsap from 'gsap'
 import styles from '../styles/Home.module.css'
@@ -33,9 +34,9 @@ export default function Home() {
           />
         </div>
         <div className={styles.menu}>
-          <a href="/proyectos">PROYECTOS</a>
-          <a href="/nosotros">NOSOTROS</a>
-          <a href="/contactanos">CONTÁCTANOS</a>
+          <Link href="/proyectos">PROYECTOS</Link>
+          <Link href="/nosotros">NOSOTROS</Link>
+          <Link href="/contactanos">CONTÁCTANOS</Link>
         </div>
       </nav>
 
